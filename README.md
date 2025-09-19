@@ -5,7 +5,7 @@ Computer Science student at Chulalongkorn University.
 -----------------------------------------------------
 
 * 🌍  I'm based in Bangkok, Thailand
-* ✉️  You can contact me at [nonthpawit@gmail.com](mailto:nonthpawit@gmail.com)
+* ✉️  You can contact me at [nonthpawit@gmail.com](mailto:nonthpawits@gmail.com)
 * 🧠  I'm learning java
 
 ### Skills

@@ -1,33 +1,47 @@
-Hi 👋 My name is Nonthpawit S.
-==============================
+<div align="center">
 
-Computer Science student at Chulalongkorn University.
------------------------------------------------------
+# Hi 👋, I'm Nonthpawit S.
 
-* 🌍  I'm based in Bangkok, Thailand
-* ✉️  You can contact me at [nonthpawits@gmail.com](mailto:nonthpawits@gmail.com)
-* 🧠  I'm learning java
+**Computer Science Student @ Chulalongkorn University**  
+Building intelligent systems, computer vision pipelines, and full-stack applications in Bangkok, Thailand 🇹🇭
 
-### Skills
+[![Email](https://img.shields.io/badge/Email-nonthpawits%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nonthpawits@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-MonkeyZ--04-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MonkeyZ-04)
+[![Instagram](https://img.shields.io/badge/Instagram-%40monkeyz__np-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/monkeyz_np)
+[![Discord](https://img.shields.io/badge/Discord-_monkeyz-5865F2?style=for-the-badge&logo=discord&logoColor=white)](#)
 
+</div>
+
+---
+
+### 👨‍💻 About Me
+
+- 🎓 **Education:** Final-year Computer Science student at Chulalongkorn University
+- 📍 **Location:** Bangkok, Thailand
+- 🧠 **Currently Exploring:** Java, deep learning architectures, and scalable software design
+- 📫 **Reach out:** [nonthpawits@gmail.com](mailto:nonthpawits@gmail.com)
+
+---
+
+### 🛠️ Tech Stack
 
 <p align="left">
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a>
-<a href="https://kotlinlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/kotlin-colored.svg" width="36" height="36" alt="Kotlin" /></a>
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a>
-  <a href="[https://developer.mozilla.org/en-US/docs/Web/JavaScript](https://www.java.com/en/)" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
 </p>
 
+---
 
-### Socials
+### 📊 GitHub Analytics
 
-<p align="left"> <a href="https://discord.com/users/_monkeyz" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /></a> <a href="https://www.github.com/MonkeyZ-04" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a> <a href="http://www.instagram.com/monkeyz_np" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /></a></p>
-
-### Badges
-
-<b>My GitHub Stats</b>
-
-<a href="http://www.github.com/MonkeyZ-04"><img src="https://github-readme-streak-stats.herokuapp.com/?user=MonkeyZ-04&stroke=ffffff&background=1c1917&ring=f97316&fire=f97316&currStreakNum=ffffff&currStreakLabel=f97316&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
-
-<a href="https://github.com/MonkeyZ-04" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MonkeyZ-04&langs_count=10&title_color=f97316&text_color=ffffff&icon_color=3382ed&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+<div align="center">
+  <a href="https://github.com/MonkeyZ-04">
+    <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=MonkeyZ-04&stroke=ffffff&background=1c1917&ring=f97316&fire=f97316&currStreakNum=ffffff&currStreakLabel=f97316&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="GitHub Streak" />
+  </a>
+  <a href="https://github.com/MonkeyZ-04">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MonkeyZ-04&langs_count=8&layout=compact&title_color=f97316&text_color=ffffff&icon_color=f97316&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20Languages" alt="Top Languages" />
+  </a>
+</div>
